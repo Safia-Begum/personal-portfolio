@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Contact Me</h1>
+    <p>Get In Touch With Me</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+    <h2>Contact Form</h2>
+
+    <form onsubmit="return submitForm()">
+
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Email Address:</label>
+        <input type="email" name="email" required>
+
+        <label>Message:</label>
+        <textarea name="message" rows="5" required></textarea>
+
+        <h3>Select Your Interests:</h3>
+
+        <input type="checkbox" name="interest" value="Web Design">
+        Web Design
+
+        <br>
+
+        <input type="checkbox" name="interest" value="Programming">
+        Programming
+
+        <br>
+
+        <input type="checkbox" name="interest" value="Database">
+        Database
+
+        <h3>Preferred Contact Method:</h3>
+
+        <input type="radio" name="contact" value="Email" required>
+        Email
+
+        <input type="radio" name="contact" value="Phone">
+        Phone
+
+        <br><br>
+
+        <label>Department or Course:</label>
+
+        <select name="department" required>
+            <option value="">Select Department</option>
+            <option value="CSE">CSE</option>
+            <option value="EEE">EEE</option>
+            <option value="Business">Business</option>
+            <option value="English">English</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+        <input type="reset" value="Reset">
+
+        <input type="button" value="Alert" onclick="showAlert()">
+
+    </form>
+
+</section>
+
+<footer>
+    <p>Copyright &copy; 2026 Safia Begum. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
